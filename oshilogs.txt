@@ -12,35 +12,45 @@ mode AUTO: akun=1 menu=Claim Daily, Auto All Tasks, Verify Single Task, Watch An
 
 
 ===== [1/1] Sarmita =====
-[1]Sarmita     |16:18:40 | 10-12-2026| login OK @sarmiita | score=4370 rank=1266
-[1]Sarmita     |16:18:40 | 10-12-2026| serverTime=2026-12-10T16:18:40.000Z local=2026-12-10T16:18:40.239Z
+[1]Sarmita     |17:33:28 | 11-12-2026| login OK @sarmiita | score=4390 rank=1248
+[1]Sarmita     |17:33:28 | 11-12-2026| serverTime=2026-12-11T17:33:28.000Z local=2026-12-11T17:33:28.317Z
 --> [1]Sarmita menjalankan: Claim Daily
-[1]Sarmita     |16:18:42 | 10-12-2026| daily: OK +10 poin score=4380
---> [1]Sarmita menjalankan: Auto All Tasks (1 pending)
-[1]Sarmita     |16:18:43 | 10-12-2026| [1/1] b3362d10 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"b3362d10-7cb3-41e0-84ba-a6e6d016e266","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"213086587465987 | proof=https://x.com/sarmiita/status/2131060767504030023
-[1]Sarmita     |16:18:43 | 10-12-2026| mode auto: verify 1 task pertama (pakai --limit N untuk atur, atau jalan interaktif untuk pilih).
-[1]Sarmita     |16:18:45 | 10-12-2026| [1/1] b3362d10 (reply) verify OK http=200 resp={"ok":true,"already":true,"points":10,"taskState":{"tasks":[{"id":"b3362d10-7cb3-41e0-84ba-a6e6d016e266","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"2130865874659876 | proof=https://x.com/sarmiita/status/2131060690021525139
+[1]Sarmita     |17:33:31 | 11-12-2026| daily: OK +10 poin score=4400
+--> [1]Sarmita menjalankan: Auto All Tasks (6 pending)
+[1]Sarmita     |17:33:32 | 11-12-2026| [1/6] c5dff9c5 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"c5dff9c5-54e6-461d-a68b-8b2d06fb58ce","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"213143039629873 | proof=https://x.com/sarmiita/status/2131441875232684206
+[1]Sarmita     |17:33:32 | 11-12-2026| delay 10s...
+[1]Sarmita     |17:33:45 | 11-12-2026| [2/6] 401d2268 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"c5dff9c5-54e6-461d-a68b-8b2d06fb58ce","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"213143039629873 | proof=https://x.com/sarmiita/status/2131442041726204149
+[1]Sarmita     |17:33:45 | 11-12-2026| delay 10s...
+[1]Sarmita     |17:33:57 | 11-12-2026| [3/6] 23c50faa (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"c5dff9c5-54e6-461d-a68b-8b2d06fb58ce","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"213143039629873 | proof=https://x.com/sarmiita/status/2131441795340078922
+[1]Sarmita     |17:33:57 | 11-12-2026| delay 10s...
+[1]Sarmita     |17:34:11 | 11-12-2026| [4/6] c219f785 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"c5dff9c5-54e6-461d-a68b-8b2d06fb58ce","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"213143039629873 | proof=https://x.com/sarmiita/status/2131441892875446545
+[1]Sarmita     |17:34:11 | 11-12-2026| delay 10s...
+[1]Sarmita     |17:34:23 | 11-12-2026| [5/6] aeefe01a (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"c5dff9c5-54e6-461d-a68b-8b2d06fb58ce","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"213143039629873 | proof=https://x.com/sarmiita/status/2131442196946669757
+[1]Sarmita     |17:34:23 | 11-12-2026| delay 10s...
+[1]Sarmita     |17:34:35 | 11-12-2026| [6/6] 820ce704 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"c5dff9c5-54e6-461d-a68b-8b2d06fb58ce","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"213143039629873 | proof=https://x.com/sarmiita/status/2131442109279374092
+[1]Sarmita     |17:34:35 | 11-12-2026| mode auto: verify 1 task pertama (pakai --limit N untuk atur, atau jalan interaktif untuk pilih).
+[1]Sarmita     |17:34:37 | 11-12-2026| [1/1] c5dff9c5 (reply) verify OK http=200 resp={"ok":true,"already":true,"points":10,"taskState":{"tasks":[{"id":"c5dff9c5-54e6-461d-a68b-8b2d06fb58ce","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"2131430396298735 | proof=https://x.com/sarmiita/status/2131442064187193379
 --> [1]Sarmita menjalankan: Watch Anime
-[1]Sarmita     |16:18:46 | 10-12-2026| watch: semua video sudah completed
+[1]Sarmita     |17:34:38 | 11-12-2026| watch: semua video sudah completed
 --> [1]Sarmita menjalankan: Read Article
-[1]Sarmita     |16:18:48 | 10-12-2026| news: 38/38 artikel selesai dibaca
-[1]Sarmita     |16:18:49 | 10-12-2026| mint eligibility: {"userId":"1748254288797962240","wallet":{"state":"registered","ready":true},"youtube":{"url":"https://www.youtube.com/@SarmitaLovia","status":"submitted","revision":"95a5a4e4-e2bc-4f21-88bc-2f9230186
-[1]Sarmita     |16:18:49 | 10-12-2026| news: semua artikel sudah dibaca
+[1]Sarmita     |17:34:38 | 11-12-2026| news: 38/38 artikel selesai dibaca
+[1]Sarmita     |17:34:40 | 11-12-2026| mint eligibility: {"userId":"1748254288797962240","wallet":{"state":"registered","ready":true},"youtube":{"url":"https://www.youtube.com/@SarmitaLovia","status":"submitted","revision":"95a5a4e4-e2bc-4f21-88bc-2f9230186
+[1]Sarmita     |17:34:40 | 11-12-2026| news: semua artikel sudah dibaca
 --> [1]Sarmita menjalankan: Quiz Anime
 --> [1]Sarmita menjalankan: Music Missions (realtime, bisa lama!)
-[1]Sarmita     |16:18:51 | 10-12-2026| music: kedua misi sudah tercapai, stop
-[1]Sarmita     |16:18:51 | 10-12-2026| mission music-listens-10: sudah diklaim
-[1]Sarmita     |16:18:51 | 10-12-2026| mission music-minutes-30: sudah diklaim
-[1]Sarmita     |16:18:51 | 10-12-2026| mission anime-completed-3: sudah diklaim
+[1]Sarmita     |17:34:41 | 11-12-2026| music: kedua misi sudah tercapai, stop
+[1]Sarmita     |17:34:42 | 11-12-2026| mission music-listens-10: sudah diklaim
+[1]Sarmita     |17:34:42 | 11-12-2026| mission music-minutes-30: sudah diklaim
+[1]Sarmita     |17:34:42 | 11-12-2026| mission anime-completed-3: sudah diklaim
 --> [1]Sarmita menjalankan: Claim Missions
-[1]Sarmita     |16:18:52 | 10-12-2026| mission music-listens-10: sudah diklaim
-[1]Sarmita     |16:18:52 | 10-12-2026| mission music-minutes-30: sudah diklaim
-[1]Sarmita     |16:18:52 | 10-12-2026| mission anime-completed-3: sudah diklaim
+[1]Sarmita     |17:34:42 | 11-12-2026| mission music-listens-10: sudah diklaim
+[1]Sarmita     |17:34:42 | 11-12-2026| mission music-minutes-30: sudah diklaim
+[1]Sarmita     |17:34:42 | 11-12-2026| mission anime-completed-3: sudah diklaim
 --> [1]Sarmita menjalankan: Check Eligibility
 
 --- eligibility [1]Sarmita ---
-  @sarmiita | score=4370 rank=1266
-  tasks    [#################---] 5/6
+  @sarmiita | score=4390 rank=1248
+  tasks    [#####---------------] 2/8
   mission  music-listens-10:      claimed
   mission  music-minutes-30:      claimed
   mission  anime-completed-3:     claimed
@@ -51,17 +61,17 @@ mode AUTO: akun=1 menu=Claim Daily, Auto All Tasks, Verify Single Task, Watch An
   mint: requirementsMet=false mintOpen=false discord=true
 
 --> [1]Sarmita menjalankan: Read Manga
-[1]Sarmita     |16:18:54 | 10-12-2026| manga: 0/13 chapter belum completed
+[1]Sarmita     |17:34:47 | 11-12-2026| manga: 0/13 chapter belum completed
 --> [1]Sarmita menjalankan: Get Gift
-[1]Sarmita     |16:18:57 | 10-12-2026| gift: 3/12 belum diterima
-[1]Sarmita     |16:18:57 | 10-12-2026| gift room-oshii-birthday-cake-20261202: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
-[1]Sarmita     |16:19:00 | 10-12-2026| gift room-hologram-projector-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
-[1]Sarmita     |16:19:03 | 10-12-2026| gift room-oshii-bottle-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
+[1]Sarmita     |17:34:51 | 11-12-2026| gift: 3/12 belum diterima
+[1]Sarmita     |17:34:52 | 11-12-2026| gift room-oshii-birthday-cake-20261202: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
+[1]Sarmita     |17:34:55 | 11-12-2026| gift room-hologram-projector-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
+[1]Sarmita     |17:34:58 | 11-12-2026| gift room-oshii-bottle-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
 --> [1]Sarmita menjalankan: Setup Profile
-[1]Sarmita     |16:19:05 | 10-12-2026| profile: bio="https://x.com/sarmiita" fav=oshi rewardAt=1791814231
-[1]Sarmita     |16:19:05 | 10-12-2026| profile: bonus sudah diklaim, skip
+[1]Sarmita     |17:35:01 | 11-12-2026| profile: bio="https://x.com/sarmiita" fav=oshi rewardAt=1791814231
+[1]Sarmita     |17:35:01 | 11-12-2026| profile: bonus sudah diklaim, skip
 --> [1]Sarmita menjalankan: Bind Wallet
-[1]Sarmita     |16:19:06 | 10-12-2026| wallet: sudah terikat C2vuaxfgbk... (solana)
+[1]Sarmita     |17:35:02 | 11-12-2026| wallet: sudah terikat C2vuaxfgbk... (solana)
 
 == RINGKASAN ==
-- Sarmita: daily=claimed | tasks OK 2/2 | misi klaim 0 (+0pt) | kuis benar 0 (+0pt) | watch 0/0 completed | musik 0 trek ~0s | artikel 0 dibaca | manga 0/13 completed | gift 0/12 diterima | profile - | wallet bound | mint req=false open=false
+- Sarmita: daily=claimed | tasks OK 7/7 | misi klaim 0 (+0pt) | kuis benar 0 (+0pt) | watch 0/0 completed | musik 0 trek ~0s | artikel 0 dibaca | manga 0/13 completed | gift 0/12 diterima | profile - | wallet bound | mint req=false open=false
